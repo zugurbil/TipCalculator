@@ -6,6 +6,10 @@ import javafx.scene.Scene;
 import javafx.stage.Stage;
 
 public class TipCalculator extends Application {
+    public void start() throws Exception {
+        start(null);
+    }
+
     @Override
     public void start(Stage stage) throws Exception {
         Parent root =
